@@ -8,5 +8,5 @@ menu:
 ---
 
     
-Email me : corey@madjic.net
+Email me : Corey@madjic.net
 Instagram: @corey__goldberg

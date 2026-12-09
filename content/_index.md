@@ -1,9 +1,9 @@
 ---
-title: "Portfolio"
+title: "Galleries"
 date: 2026-04-06
 menus:
   main:
-    name: Portfolio
+    name: Galleries
     weight: 20
 ---
 
