@@ -1,7 +1,7 @@
 ---
 layout: prose
 rss_ignore: true
-title: About
+title: Hi, I'm Corey
 menu:
   main:
     name: Home
