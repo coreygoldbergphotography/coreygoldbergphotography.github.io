@@ -7,3 +7,4 @@ menu:
     name: Home
     weight: 10
 ---
+I shoot pictures

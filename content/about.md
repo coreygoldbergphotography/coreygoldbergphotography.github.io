@@ -1,11 +1,12 @@
 ---
 layout: prose
 rss_ignore: true
-title: About
+title: Contact Me
 menu:
   main:
     weight: 90
 ---
 
     
-Coming soon.
+Email me : corey@madjic.net
+Instagram: @corey__goldberg
