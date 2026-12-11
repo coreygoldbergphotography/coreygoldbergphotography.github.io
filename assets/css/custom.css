@@ -13,3 +13,9 @@ a.btn {
     font-size: 3rem;
     text-align: center;
 }
+
+.featured-card {
+    height: 350px;
+    width: 350px;
+    min-height: 0;
+}
