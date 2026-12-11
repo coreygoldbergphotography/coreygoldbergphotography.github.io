@@ -15,7 +15,12 @@ a.btn {
 }
 
 .featured-card {
-    height: 420px;
-    width: 350px;
-    min-height: 0;
+    width: 75%;
+    max-width: 1200px;
+    height: 350px;
+}
+
+.featured {
+    display: flex;
+    justify-content: center;
 }
